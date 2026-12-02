@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Penpot community plugin icon">
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#18191F" stroke="#31EFB8" stroke-width="4"/>
+  <path d="M44 36l-8 12v14h16V48l-8-12Zm20-6l-8 12v20h16V42l-8-12Zm20 6l-8 12v14h16V48l-8-12Z" fill="#31EFB8"/>
+  <path d="M32 62l32 14 32-14v28l-32 14-32-14V62Z" fill="#F8FAFC"/>
+  <path d="M64 76l32-14v28l-32 14V76Z" fill="#CBD5E1"/>
+</svg>

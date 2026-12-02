@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "penpot",
+  "displayName": "Penpot",
+  "version": "1.0.0",
+  "description": "Community plugin for Penpot: inspect layers, components, and design tokens, export visuals, and edit open Penpot files via Penpot's official MCP server.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Inspect the active Penpot page structure, components, and design tokens",
+    "Export the selected Penpot board and implement it in clean frontend code",
+    "Create or update a color, typography, and spacing token set in my open Penpot file"
+  ],
+  "author": {
+    "name": "GuenoleK (Dreambel Tech)",
+    "url": "https://github.com/dreambel-tech"
+  },
+  "homepage": "https://github.com/dreambel-tech/antigravity-penpot",
+  "repository": "https://github.com/dreambel-tech/antigravity-penpot",
+  "license": "MIT",
+  "keywords": [
+    "penpot",
+    "design",
+    "ui",
+    "ux",
+    "tokens",
+    "design-to-code"
+  ]
+}
