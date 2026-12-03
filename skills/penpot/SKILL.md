@@ -9,7 +9,7 @@ description: >-
 
 # Penpot Design & Code Integration
 
-Use the bundled **`penpot_mcp`** server (`https://design.penpot.app/mcp/stream`, authenticated via OAuth 2.0) to work with live Penpot design files.
+Use the bundled **`penpot-community_mcp`** server (`https://design.penpot.app/mcp/stream`, authenticated via OAuth 2.0) to work with live Penpot design files.
 
 ## How Penpot MCP Connects
 - Penpot's MCP server talks to an **open Penpot design file** through the built-in MCP plugin running in the browser tab.
@@ -35,5 +35,5 @@ Use the bundled **`penpot_mcp`** server (`https://design.penpot.app/mcp/stream`,
 ## Safety & Troubleshooting
 - **Confirm major edits**: Before deleting shapes/pages, replacing token sets, or doing large restructures, summarize the planned changes and confirm with the user unless they explicitly requested that exact operation.
 - **Never call `submit_feedback` unprompted**: It emails the Penpot instance operators with the user's name and email; only invoke it when explicitly requested.
-- **Unauthorized / stuck on Starting**: Direct the user to **Customizations → Installed → MCP Servers** and click **Authenticate** next to `penpot_mcp`, and make sure **Penpot MCP** is enabled under **Account Settings → Integrations** on `design.penpot.app` with their design file open.
+- **Unauthorized / stuck on Starting**: Direct the user to **Customizations → Installed → MCP Servers** and click **Authenticate** next to `penpot-community_mcp`, and make sure **Penpot MCP** is enabled under **Account Settings → Integrations** on `design.penpot.app` with their design file open.
 - **Tab suspended / stale heartbeat**: Ask the user to focus or reload their Penpot browser tab so the MCP plugin reconnects.

@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "penpot",
-  "displayName": "Penpot",
-  "version": "1.0.0",
+  "name": "penpot-community",
+  "displayName": "Penpot (Community)",
+  "version": "1.0.1",
   "description": "Community plugin for Penpot: inspect layers, components, and design tokens, export visuals, and edit open Penpot files via Penpot's official MCP server.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

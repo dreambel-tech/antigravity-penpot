@@ -13,8 +13,10 @@ agy plugin install https://github.com/dreambel-tech/antigravity-penpot
 After installation:
 
 1. On [design.penpot.app](https://design.penpot.app), go to **Your account → Integrations** and enable **Penpot MCP**.
-2. In Antigravity, open **Customizations → Installed → MCP Servers** (note: use the **Installed** page's MCP Servers section rather than the plugin detail tab if it shows *Starting...*) and click **Authenticate** next to `penpot_mcp`.
+2. In Antigravity, open **Customizations → Installed → MCP Servers** *(restart Antigravity App if the newly installed plugin does not appear immediately; use the **Installed** page's MCP Servers section rather than the plugin detail tab if it shows Starting...)* and click **Authenticate** next to `penpot-community_mcp`.
 3. Open your target design file in Penpot and keep its browser tab active while working with Antigravity.
+
+> Uses the `penpot-community` plugin ID so it will never collide with any future official Penpot plugin.
 
 ### Alternatives
 
@@ -46,7 +48,7 @@ If you run Penpot's local MCP server (`npx -y @penpot/mcp@latest`), point `serve
 
 | Component | Description |
 | --- | --- |
-| **MCP Server (`penpot_mcp`)** | Connects to Penpot's official hosted Streamable HTTP MCP server (`https://design.penpot.app/mcp/stream`) with native OAuth 2.0 (CIMD/DCR + PKCE). |
+| **MCP Server (`penpot-community_mcp`)** | Connects to Penpot's official hosted Streamable HTTP MCP server (`https://design.penpot.app/mcp/stream`) with native OAuth 2.0 (CIMD/DCR + PKCE). |
 | **Skill (`/penpot`)** | Guides session orientation (`high_level_overview`, `penpot_api_info`), design-to-code inspection & exports (`export_shape`), and live canvas/token editing (`execute_code`, `import_image`). |
 | **Rules (`rules/AGENTS.md`)** | Requires API verification before mutations, confirmation before destructive/bulk edits, and blocks unsolicited `submit_feedback` calls or secret leaks. |
 

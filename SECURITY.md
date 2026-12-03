@@ -11,7 +11,7 @@ This plugin executes **zero local code** and bundles **zero third-party dependen
 - No MCP keys, access tokens, or secrets are stored in this repository.
 - Penpot MCP only operates on design files that you actively open and connect in your Penpot browser session; it does not have direct access to your local filesystem.
 - `rules/AGENTS.md` requires verifying Penpot Plugin API calls first, confirming before deleting pages/boards/components or overwriting token sets, and blocks unsolicited `submit_feedback` calls (which transmit your name and email to the Penpot instance operator).
-- You can revoke access at any time from **Penpot → Your account → Integrations** or by signing out of `penpot_mcp` in Antigravity.
+- You can revoke access at any time from **Penpot → Your account → Integrations** or by signing out of `penpot-community_mcp` in Antigravity.
 
 ## Reporting a Vulnerability
 
